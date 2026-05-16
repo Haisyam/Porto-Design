@@ -5,6 +5,5 @@ export type Poster = {
   image: string;
   instagramUrl?: string | null;
   year: string;
-  tools: string[];
   description: string;
 };

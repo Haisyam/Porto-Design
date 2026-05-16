@@ -43,7 +43,6 @@ export default function Home() {
           genre: poster.category,
           dateCreated: `${poster.year}-01-01`,
           image: `${siteConfig.siteUrl}${poster.image}`,
-          keywords: poster.tools.join(", "),
           url: poster.instagramUrl || siteConfig.siteUrl,
         })),
       },

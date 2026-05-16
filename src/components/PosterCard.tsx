@@ -55,17 +55,6 @@ export default function PosterCard({ poster, onPreview }: PosterCardProps) {
           </p>
         </div>
 
-        <div className="flex flex-wrap gap-2">
-          {poster.tools.map((tool) => (
-            <span
-              key={tool}
-              className="rounded-full border border-neutral-200 px-3 py-1 text-xs text-neutral-600"
-            >
-              {tool}
-            </span>
-          ))}
-        </div>
-
         <div
           className={`grid gap-2 ${
             poster.instagramUrl ? "grid-cols-2" : "grid-cols-1"

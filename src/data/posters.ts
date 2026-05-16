@@ -9,7 +9,6 @@ const posters: Poster[] = [
     image: "/posters/1.png",
     instagramUrl: null,
     year: "2026",
-    tools: ["Canva"],
     description: "Poster Feed BEM UNMA",
   },
   {
@@ -20,7 +19,6 @@ const posters: Poster[] = [
     instagramUrl:
       "https://www.instagram.com/p/DWDd7XWDzno/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     year: "2026",
-    tools: ["Canva"],
     description: "Poster Feed BEM UNMA",
   },
   {
@@ -31,7 +29,6 @@ const posters: Poster[] = [
     instagramUrl:
       "https://www.instagram.com/p/DX0tyJHDlzs/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     year: "2026",
-    tools: ["Canva"],
     description: "Poster Feed BEM UNMA",
   },
   {
@@ -42,7 +39,6 @@ const posters: Poster[] = [
     instagramUrl:
       "https://www.instagram.com/p/DXYbotzD0Wm/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     year: "2026",
-    tools: ["Canva"],
     description: "Poster Feed BEM UNMA",
   },
   {
@@ -53,7 +49,6 @@ const posters: Poster[] = [
     instagramUrl:
       "https://www.instagram.com/p/DRd5_rZj8p1/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     year: "2026",
-    tools: ["Canva"],
     description: "Poster Feed BEM UNMA",
   },
   {
@@ -64,7 +59,6 @@ const posters: Poster[] = [
     instagramUrl:
       "https://www.instagram.com/p/DRcE83tjz9z/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     year: "2026",
-    tools: ["Canva"],
     description: "Poster Feed BEM UNMA",
   },
   {
@@ -75,7 +69,6 @@ const posters: Poster[] = [
     instagramUrl:
       "https://www.instagram.com/p/DU7RyhvDwgx/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     year: "2026",
-    tools: ["Canva"],
     description: "Poster Feed BEM UNMA",
   },
   {
@@ -86,7 +79,6 @@ const posters: Poster[] = [
     instagramUrl:
       "https://www.instagram.com/p/DRdp7DEj-pE/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     year: "2026",
-    tools: ["Canva"],
     description: "Poster Feed BEM UNMA",
   },
   {
@@ -96,7 +88,6 @@ const posters: Poster[] = [
     image: "/posters/9.png",
     instagramUrl: null,
     year: "2026",
-    tools: ["Canva"],
     description: "Poster Feed BEM UNMA",
   },
   {
@@ -107,7 +98,6 @@ const posters: Poster[] = [
     instagramUrl:
       "https://www.instagram.com/p/DYTS8zUuVX6/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     year: "2026",
-    tools: ["Canva"],
     description: "Poster Feed BEM UNMA",
   },
   {
@@ -118,7 +108,6 @@ const posters: Poster[] = [
     instagramUrl:
       "https://www.instagram.com/p/DXy5bRBjPmb/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     year: "2026",
-    tools: ["Canva"],
     description: "Poster Feed BEM UNMA",
   },
   {
@@ -129,7 +118,6 @@ const posters: Poster[] = [
     instagramUrl:
       "https://www.instagram.com/p/DYP0-IXn4hT/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     year: "2026",
-    tools: ["Canva"],
     description: "Poster Feed BEM FEST",
   },
   {
@@ -139,7 +127,6 @@ const posters: Poster[] = [
     image: "/posters/13.png",
     instagramUrl: null,
     year: "2026",
-    tools: ["Canva"],
     description: "Poster Feed BEM FEST",
   },
   {
@@ -150,7 +137,6 @@ const posters: Poster[] = [
     instagramUrl:
       "https://www.instagram.com/p/DWl-Dcngbhx/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     year: "2026",
-    tools: ["Canva"],
     description: "Poster Feed BEM FEST",
   },
 ];
